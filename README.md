@@ -41,12 +41,15 @@ This project was developed collaboratively by a dedicated team:
 
 ### 👨‍💻 Lead Developer
 
-* **Mohamed Rani Mohamed Abu Saada**
-  GitHub: https://github.com/morani20
+* **Raed Rabie Helmy Alhallaq**
+  GitHub:  https://github.com/RaedAlhallaq/VolunGate-IUG
 
 ---
 
 ### 👩‍💻 Frontend Engineers
+
+* **Mohamed Abu Saada**
+  GitHub: https://github.com/morani20
 
 * **Doaa Oukal**
   GitHub: https://github.com/doaaoukal
